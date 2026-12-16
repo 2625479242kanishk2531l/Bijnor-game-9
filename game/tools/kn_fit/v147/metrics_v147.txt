@@ -1,0 +1,3 @@
+== TOPS: mean |Kanishk ease - Survivor ease| at y 1.5/1.6/1.7/1.8 (torso verts), 4 tops ==
+  v146 (v136 fit)  per-height cm [0.23 2.14 0.41 1.28]  mean 1.01 cm
+  v147             per-height cm [0.81 0.63 0.42 1.3 ]  mean 0.79 cm
